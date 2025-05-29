@@ -4,9 +4,11 @@ authors = ["Heliton Martins <helitonmrf@gmail.com>"]
 version = "0.1.0"
 
 [deps]
+Chemfiles = "46823bd8-5fb3-5f92-9aa0-96921f3dd015"
 IJulia = "7073ff75-c697-5162-941a-fcdaad2a7d2a"
 Revise = "295af30f-e4ad-537b-8983-00126c2a3abe"
 
 [compat]
+Chemfiles = "0.10.42"
 IJulia = "1.27.0"
 Revise = "3.8.0"
