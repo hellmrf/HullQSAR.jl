@@ -1,0 +1,12 @@
+name = "HullQSAR"
+uuid = "c196037b-ca63-4c35-9f17-77c3a2d5f1e4"
+authors = ["Heliton Martins <helitonmrf@gmail.com>"]
+version = "0.1.0"
+
+[deps]
+IJulia = "7073ff75-c697-5162-941a-fcdaad2a7d2a"
+Revise = "295af30f-e4ad-537b-8983-00126c2a3abe"
+
+[compat]
+IJulia = "1.27.0"
+Revise = "3.8.0"
