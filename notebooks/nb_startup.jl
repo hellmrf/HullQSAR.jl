@@ -10,7 +10,8 @@ SINGLE_X = Dict()
 for n in ("aspirina", "diazepam", "paracetamol")
     SINGLE_X[n] = Dict(
         "2d" => abspath(joinpath(SINGLE_DIR, "$(n)_2d.mol")),
-        "3d" => abspath(joinpath(SINGLE_DIR, "$(n)_3d.sdf")),
+        "3d_pdb" => abspath(joinpath(SINGLE_DIR, "$(n)_3d.pdb")),
+        "3d_sdf" => abspath(joinpath(SINGLE_DIR, "$(n)_3d.sdf")),
         "3d_mol2" => abspath(joinpath(SINGLE_DIR, "$(n)_3d.mol2")),
     )
 end
